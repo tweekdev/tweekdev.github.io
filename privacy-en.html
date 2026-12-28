@@ -48,7 +48,7 @@ footer.site a{color:var(--muted)}
 <main class="wrap">
 <p class="lang"><a href="privacy-fr.html" lang="fr" hreflang="fr">Lire cette politique en français →</a></p>
 <h1>Privacy Policy for tweekdev iOS Apps</h1>
-<p>Effective date: December 26, 2026<br>Address of this policy: <a href="https://tweekdev.github.io/privacy-en.html">https://tweekdev.github.io/privacy-en.html</a></p>
+<p>Effective date: December 28, 2026<br>Address of this policy: <a href="https://tweekdev.github.io/privacy-en.html">https://tweekdev.github.io/privacy-en.html</a></p>
 <h3>1. Data controller</h3>
 <p>The apps Roast, Cedar, Umami, Bloom, Amber, Selah and Coals are developed and published by tweekdev, an individual non-trader under the EU Digital Services Act (DSA). They are offered on a personal, non-commercial basis.</p>
 <p>Contact: <a href="mailto:tweekdev.support@icloud.com">tweekdev.support@icloud.com</a></p>
@@ -70,7 +70,7 @@ footer.site a{color:var(--muted)}
 <h4>Roast (coffee, brew, caffeine and hydration tracking)</h4>
 <ul>
 <li>Local storage and private iCloud, as described in section 3.</li>
-<li><strong>Apple Health (HealthKit), optional.</strong> If you allow it, Roast reads and saves caffeine and water in Apple Health. See section 5.</li>
+<li><strong>Apple Health (HealthKit), optional.</strong> If you allow it, Roast reads and saves caffeine and water, reads sleep (without saving it), and saves estimated milk carbohydrates and calories in Apple Health. See section 5.</li>
 <li><strong>Camera and photo library, optional.</strong> The camera is used to scan the label of a coffee bag, and the photo library to read the label from an existing photo. Reading happens on the device to pre-fill the bag's card.</li>
 <li><strong>Bluetooth, optional.</strong> Roast can connect to an Acaia Lunar scale to measure extraction in real time.</li>
 <li><strong>Web import of coffee cards, optional.</strong> When you import a coffee card from a web page, the app downloads that page from the website concerned, which then receives your IP address.</li>
@@ -103,10 +103,10 @@ footer.site a{color:var(--muted)}
 </ul>
 <h4>Bloom (hydration tracking)</h4>
 <ul>
-<li>Local storage and private iCloud, as described in section 3.</li>
-<li><strong>Apple Health (HealthKit), optional.</strong> If you allow it, Bloom reads and saves in Apple Health the hydration (water), caffeine, alcohol and nutrition (calories, sugars, macro- and micronutrients) of your drinks. See section 5.</li>
+<li><strong>Local storage and private iCloud (no health data).</strong> Your drinks, intakes (water, caffeine, alcohol, calories, nutrients) and goals stay only on your iPhone and are never sent to iCloud (they may be included in your iPhone backup if you have enabled it). If iCloud is turned on, only your scanned or created products (barcode, name, brand, category, volume) and your display and reminder settings are synced to your private iCloud database (<code>CKDatabase.private</code>).</li>
+<li><strong>Apple Health (HealthKit), optional.</strong> If you allow it, Bloom reads and saves up to 35 Apple Health data types (hydration/water, caffeine, alcohol, and nutrition: calories, sugars, macro- and micronutrients). This data stays on your iPhone and in Apple Health: Bloom never copies it to iCloud. See section 5.</li>
 <li><strong>Camera, optional.</strong> It is used to scan the barcode or QR code of your drinks.</li>
-<li><strong>Barcode lookup in OpenFoodFacts, optional.</strong> When you scan a barcode, the app sends that barcode to OpenFoodFacts (world.openfoodfacts.org) to retrieve the product details. OpenFoodFacts then receives that barcode and your IP address. OpenFoodFacts is an open database run by a third party and subject to its own privacy policy.</li>
+<li><strong>Barcode lookup in Open Food Facts, optional.</strong> When you scan or re-check a product, only its barcode is sent to Open Food Facts (world.openfoodfacts.org), with no personal identifier, to retrieve product details. Open Food Facts then receives that barcode and your IP address. Open Food Facts is an open database run by a third party and subject to its own privacy policy.</li>
 </ul>
 <h4>Amber (personal budget)</h4>
 <ul>
