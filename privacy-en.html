@@ -107,6 +107,8 @@ footer.site a{color:var(--muted)}
 <li><strong>Apple Health (HealthKit), optional.</strong> If you allow it, Bloom reads and saves up to 35 Apple Health data types (hydration/water, caffeine, alcohol, and nutrition: calories, sugars, macro- and micronutrients). This data stays on your iPhone and in Apple Health: Bloom never copies it to iCloud. See section 5.</li>
 <li><strong>Camera, optional.</strong> It is used to scan the barcode or QR code of your drinks.</li>
 <li><strong>Barcode lookup in Open Food Facts, optional.</strong> When you scan or re-check a product, only its barcode is sent to Open Food Facts (world.openfoodfacts.org), with no personal identifier, to retrieve product details. Open Food Facts then receives that barcode and your IP address. Open Food Facts is an open database run by a third party and subject to its own privacy policy.</li>
+<li><strong>Weather (Apple Weather), optional and off by default.</strong> If you turn it on, Bloom sends your approximate location to Apple, without your name, to find today's high temperature. Bloom does not store this location and does not share it with anyone else.</li>
+<li><strong>Exercise, optional and off by default.</strong> If you turn it on, Bloom reads how long you worked out today from Apple Health to suggest one more glass. Bloom does not store this duration, send it, or copy it to iCloud. See section 5.</li>
 </ul>
 <h4>Amber (personal budget)</h4>
 <ul>
@@ -129,7 +131,7 @@ footer.site a{color:var(--muted)}
 <h3>5. Apple Health (HealthKit) data</h3>
 <p>This section only concerns Roast and Bloom. Access to Apple Health is optional: it only happens if you allow it, and you can withdraw this permission at any time in the Apple Health settings.</p>
 <ul>
-<li>Data read from Apple Health is only used to display and consolidate your tracking in the app and, in Roast, to compare your sleep with your coffees.</li>
+<li>Data read from Apple Health is only used to display and consolidate your tracking in the app, in Roast, to compare your sleep with your coffees and, in Bloom, to suggest one more glass after exercise.</li>
 <li>In accordance with App Store Guideline 5.1.3(ii), health data from Apple Health (HealthKit) stays strictly on your device and in Apple Health. It is never synced to iCloud, neither to the private database (<code>CKDatabase.private</code>) nor to any other iCloud database.</li>
 <li>Health data is never shared with third parties.</li>
 <li>Health data is never used for advertising, marketing or data mining.</li>
